@@ -45,7 +45,7 @@ Design a low-voltage solar microgrid that detects faults early, isolates only th
 This is a 12V learning prototype, not a certified protection device. Faults are injected through high-wattage resistors with a fuse, never by shorting the battery directly.
 
 ## Documents
-- 📄 [Project Stage-I Report (PDF)](Project_Stage_I_Report_Merged_(1).pdf)
+- 📄 [Project Stage-I Report (PDF)](Project_Stage_I_Report_Merged (1).pdf)
 - 📊 [Project Presentation (PPTX)](Project%20PPT.pptx)
 
 ## Author
